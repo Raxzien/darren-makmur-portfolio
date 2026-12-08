@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darren Makmur | AI Engineer &amp; Creative Technologist</title>
+<meta name="description" content="Darren Makmur: AI student at BINUS University, first author at ICICyTA 2026, building on-device vision, diffusion, OCR + NLP and self-hosted AI agents. Co-creator of Roblox animation Shorts with 35M+ views.">
+<meta name="theme-color" content="#07060d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Darren Makmur | AI Engineer & Creative Technologist">
+<meta property="og:description" content="First author at ICICyTA 2026 · On-device vision, diffusion, OCR + NLP, AI agents · 35M+ views of Roblox animation.">
+<meta property="og:image" content="assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<div id="loader" aria-hidden="true">
+  <div class="ld-inner">
+    <div class="ld-mark">DM</div>
+    <div class="ld-bar"><i></i></div>
+    <div class="ld-num"><span id="ldNum">0</span>%</div>
+  </div>
+</div>
+
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="nav">
+  <a href="#top" class="brand" aria-label="Darren Makmur, home"><span class="brand-mark">DM</span><span class="brand-name">Darren Makmur</span></a>
+  <nav class="links" aria-label="Sections">
+    <a href="#work">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#animation">Animation</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#skills">Skills</a>
+  </nav>
+  <a href="#contact" class="btn btn-sm magnetic">Contact</a>
+  <button class="menu" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer" aria-hidden="true">
+  <a href="#work">Projects</a><a href="#research">Research</a><a href="#animation">Animation</a>
+  <a href="#leadership">Leadership</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="pulse"></span>AI student at BINUS University · Jakarta</p>
+        <h1 class="hero-title">
+          <span class="line"><span class="scramble" data-text="Darren">Darren</span></span>
+          <span class="line"><span class="scramble grad" data-text="Makmur.">Makmur.</span></span>
+        </h1>
+        <p class="roles reveal">I build as an <span class="typer" data-words="AI Engineer|ML Researcher|Creative Technologist|Game Animator|Agent Builder"></span><span class="caret">|</span></p>
+        <p class="lead reveal">From a single ESP32 camera to a self-hosted AI agent, I take models all the way from data to deployment. I am first author of a paper at ICICyTA 2026, and I co-created Roblox animation Shorts that reached <b>35M+ views</b>.</p>
+        <div class="cta reveal">
+          <a href="#work" class="btn btn-primary magnetic"><span>See my work</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="#research" class="btn btn-ghost magnetic">Read the paper</a>
+        </div>
+        <div class="badges reveal">
+          <span class="badge"><i class="dot violet"></i>ICICyTA 2026 · First Author</span>
+          <span class="badge"><i class="dot cyan"></i>GPA 3.79 / 4.00</span>
+          <span class="badge"><i class="dot lime"></i>Freshmen Leader</span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit">
+          <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+          <div class="portrait tilt"><img src="assets/img/portrait.webp" alt="Darren Makmur" width="448" height="448"></div>
+          <span class="chip c1">PyTorch</span><span class="chip c2">YOLOv5</span><span class="chip c3">F5-TTS</span><span class="chip c4">Roblox Studio</span>
+        </div>
+      </div>
+    </div>
+    <a href="#stats" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- STATS -->
+  <section id="stats" class="stats">
+    <div class="stat reveal"><b class="count" data-to="3.79" data-dec="2">0</b><span>GPA out of 4.00</span></div>
+    <div class="stat reveal"><b><span class="count" data-to="35">0</span>M+</b><span>views on animation I co-created</span></div>
+    <div class="stat reveal"><b><span class="count" data-to="3.8" data-dec="1">0</span>×</b><span>lower word error rate in my TTS paper</span></div>
+    <div class="stat reveal"><b class="count" data-to="64">0</b><span>AI freshmen I helped guide</span></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>PyTorch</span><span>Hugging Face</span><span>Diffusion Models</span><span>YOLOv5</span><span>OpenCV</span><span>ESP32-CAM</span><span>F5-TTS</span><span>Whisper</span><span>OCR</span><span>NLP</span><span>Docker</span><span>Tailscale</span><span>Linux</span><span>LLM Agents</span>
+      <span>PyTorch</span><span>Hugging Face</span><span>Diffusion Models</span><span>YOLOv5</span><span>OpenCV</span><span>ESP32-CAM</span><span>F5-TTS</span><span>Whisper</span><span>OCR</span><span>NLP</span><span>Docker</span><span>Tailscale</span><span>Linux</span><span>LLM Agents</span>
+    </div>
+    <div class="track rev">
+      <span>Premiere Pro</span><span>DaVinci Resolve</span><span>CapCut</span><span>Roblox Studio</span><span>Python</span><span>C/C++</span><span>Java</span><span>SQL</span><span>PCB Prototyping</span><span>Telegram Bot API</span><span>Gradio</span><span>Git</span>
+      <span>Premiere Pro</span><span>DaVinci Resolve</span><span>CapCut</span><span>Roblox Studio</span><span>Python</span><span>C/C++</span><span>Java</span><span>SQL</span><span>PCB Prototyping</span><span>Telegram Bot API</span><span>Gradio</span><span>Git</span>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <section id="work" class="section">
+    <div class="sec-head">
+      <p class="kicker reveal">01 / Projects</p>
+      <h2 class="reveal"><span class="scramble" data-text="Things I built">Things I built</span></h2>
+      <p class="sub reveal">Four builds from 2026, covering embedded vision, generative models, OCR pipelines and autonomous agents.</p>
+    </div>
+    <div class="bento">
+      <article class="card tilt spot reveal wide">
+        <div class="card-top"><span class="tag">Team · 2026</span><a class="gh" href="https://github.com/lutfialvarop/aol-ai" target="_blank" rel="noopener" aria-label="GitHub repository"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a></div>
+        <div class="card-icon">♻</div>
+        <h3>Embedded Waste Classification</h3>
+        <p>A trash can that sorts its own waste. I built the PCB and tested prototypes, transfer-learned YOLOv5 to tell organic from inorganic, and deployed it straight to an ESP32-CAM. It runs fully standalone, with no cloud and a single camera.</p>
+        <p class="impact">Indonesia leaves about 35% of its 31.9M tons of waste unmanaged.</p>
+        <div class="stack"><span>YOLOv5</span><span>ESP32-CAM</span><span>PCB</span><span>Python</span></div>
+      </article>
+      <article class="card tilt spot reveal">
+        <div class="card-top"><span class="tag">Team · 2026</span><a class="gh" href="https://github.com/happyvictor-Vesper/AOL" target="_blank" rel="noopener" aria-label="GitHub repository"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a></div>
+        <div class="card-icon">👕</div>
+        <h3>Lightweight Virtual Try-On</h3>
+        <p>A virtual try-on that runs locally: a VAE and a stripped-down denoising UNet, with the redundant image and text encoders and every cross-attention layer pruned away.</p>
+        <div class="stack"><span>PyTorch</span><span>Diffusion</span><span>VAE</span></div>
+      </article>
+      <article class="card tilt spot reveal">
+        <div class="card-top"><span class="tag">Team · 2026</span><a class="gh" href="https://github.com/Hattoe/nutrition_label_extractor" target="_blank" rel="noopener" aria-label="GitHub repository"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a></div>
+        <div class="card-icon">🥗</div>
+        <h3>Nutrition Label Reader + Dietary Advisor</h3>
+        <p>OCR reads a food label, extracts the macronutrients as structured data, and an NLP model turns them into dietary advice in plain language.</p>
+        <div class="stack"><span>OCR</span><span>NLP</span><span>Python</span></div>
+      </article>
+      <article class="card tilt spot reveal wide">
+        <div class="card-top"><span class="tag">Personal · 2026</span></div>
+        <div class="card-icon">🤖</div>
+        <h3>Hermes: Self-Hosted Autonomous Agent</h3>
+        <p>An autonomous AI agent living on my own Linux homelab. A cloud LLM is its brain, and it can automate tasks and work with files directly. It is reachable from anywhere over Tailscale, with a Telegram bot as its real-time mobile remote.</p>
+        <div class="term" aria-hidden="true"><span class="t-p">darren@homelab</span>:~$ <span class="t-c">hermes status</span><br><span class="t-o">● agent online · tailscale up · telegram gateway ready</span></div>
+        <div class="stack"><span>Docker</span><span>Linux</span><span>Tailscale</span><span>Telegram Bot API</span><span>LLM APIs</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section id="research" class="section research">
+    <div class="sec-head">
+      <p class="kicker reveal">02 / Research</p>
+      <h2 class="reveal"><span class="scramble" data-text="Teaching a voice Indonesian">Teaching a voice Indonesian</span></h2>
+    </div>
+    <div class="paper">
+      <div class="paper-copy reveal">
+        <span class="tag glow">ICICyTA 2026 · Telkom University · Dec 1–3, 2026</span>
+        <h3>Cross-Lingual Full Fine-Tuning of a Flow-Matching Text-to-Speech Model for Indonesian Language</h3>
+        <p class="authors"><b>Darren Makmur</b> (first author), Happy Victor Jayata Karundeng, Stefanus Benhard, Ivan Sebastian Edbert</p>
+        <p>F5-TTS was trained mostly on English and Chinese. We compared the pretrained model with two full fine-tunes for Indonesian speech. I led the literature review, the methodology and evaluation write-up, the results analysis and the references.</p>
+        <p class="note">Adding an expressive dataset pushed WER back up to 0.208, mostly through substitution errors: a useful lesson in the tradeoff between expressiveness and accuracy.</p>
+        <div class="cta">
+          <a class="btn btn-primary magnetic" href="https://github.com/happyvictor-Vesper/F5_TTS-finetuned-for-Indonesian" target="_blank" rel="noopener"><span>View the code</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <button class="btn btn-ghost magnetic" data-lightbox="assets/img/icicyta-cert.webp" data-caption="ICICyTA 2026 certificate of appreciation">See the certificate</button>
+        </div>
+      </div>
+      <div class="metrics reveal">
+        <div class="metric">
+          <div class="m-head"><span>Word Error Rate</span><em>lower is better</em></div>
+          <div class="bar"><span>Pretrained</span><i style="--w:94.8%" class="b-bad"></i><b>0.474</b></div>
+          <div class="bar"><span>Fine-tuned</span><i style="--w:24.8%" class="b-good"></i><b>0.124</b></div>
+          <div class="m-foot"><b>3.8×</b> fewer errors</div>
+        </div>
+        <div class="metric">
+          <div class="m-head"><span>Mean Opinion Score</span><em>higher is better, out of 5</em></div>
+          <div class="bar"><span>Pretrained</span><i style="--w:46.8%" class="b-bad"></i><b>2.34</b></div>
+          <div class="bar"><span>Fine-tuned</span><i style="--w:83.6%" class="b-good"></i><b>4.18</b></div>
+          <div class="m-foot"><b>+1.84</b> points of naturalness</div>
+        </div>
+        <button class="cert tilt" data-lightbox="assets/img/icicyta-cert.webp" data-caption="ICICyTA 2026 certificate of appreciation" aria-label="Open the ICICyTA 2026 certificate">
+          <img src="assets/img/icicyta-cert.webp" alt="ICICyTA 2026 certificate of appreciation for Darren Makmur and co-authors" loading="lazy" width="1625" height="1125">
+          <span class="cert-shine"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANIMATION -->
+  <section id="animation" class="section">
+    <div class="sec-head">
+      <p class="kicker reveal">03 / Animation</p>
+      <h2 class="reveal"><span class="scramble" data-text="35M+ views of Roblox stories">35M+ views of Roblox stories</span></h2>
+      <p class="sub reveal">As co-content creator I made game animation Shorts with <a href="https://hanzel-kuori-website.vercel.app" target="_blank" rel="noopener">Hanzel Kuori</a> for the Steady channel, sponsored videos included. I handled post-production end to end in Premiere Pro, DaVinci Resolve, CapCut and Roblox Studio.</p>
+    </div>
+    <div class="reel">
+      <div class="phone reveal" data-yt="fVGCFfgroSU"><img src="assets/shorts/fVGCFfgroSU.webp" alt="" loading="lazy" width="1080" height="1920"><div class="ph-ui"><span class="views">18.9M views</span><p>When Your Friend Suddenly Stopped Playing Roblox</p></div><span class="play" aria-hidden="true"></span></div>
+      <div class="phone reveal" data-yt="V77HsIPhCSs"><img src="assets/shorts/V77HsIPhCSs.webp" alt="" loading="lazy" width="1080" height="1920"><div class="ph-ui"><span class="views">15.6M views</span><p>How It Feels To Get Your Brainrot Stolen In Steal A Brainrot</p></div><span class="play" aria-hidden="true"></span></div>
+      <div class="phone reveal" data-yt="CrZLqbra4S0"><img src="assets/shorts/CrZLqbra4S0.webp" alt="" loading="lazy" width="1080" height="1920"><div class="ph-ui"><span class="views">316K views</span><p>Roblox Then Vs Now</p></div><span class="play" aria-hidden="true"></span></div>
+      <div class="phone reveal" data-yt="c9sqaqPEx8o"><img src="assets/shorts/c9sqaqPEx8o.webp" alt="" loading="lazy" width="1080" height="1920"><div class="ph-ui"><span class="views">108K views</span><p>How Roblox STEALS Your Data</p></div><span class="play" aria-hidden="true"></span></div>
+      <div class="phone reveal" data-yt="fIHwk5hVlmI"><img src="assets/shorts/fIHwk5hVlmI.webp" alt="" loading="lazy" width="1080" height="1920"><div class="ph-ui"><span class="views">98.7K views</span><p>How Are These Guys So Rich</p></div><span class="play" aria-hidden="true"></span></div>
+    </div>
+    <p class="hint reveal">Tap a video to play it here.</p>
+  </section>
+
+  <!-- LEADERSHIP -->
+  <section id="leadership" class="section">
+    <div class="sec-head">
+      <p class="kicker reveal">04 / Leadership</p>
+      <h2 class="reveal"><span class="scramble" data-text="People, trails and teams">People, trails and teams</span></h2>
+    </div>
+
+    <div class="lead-row">
+      <div class="lead-copy reveal">
+        <span class="tag">BINUS University · 2025 – 2026</span>
+        <h3>Freshmen Leader &amp; Freshmen Partner</h3>
+        <p>I helped run orientation for the <b>64 new students</b> of the Artificial Intelligence major, and personally mentored two groups of <b>9 and 13</b> through orientation and adaptation, all the way to their first community projects.</p>
+        <ul class="ticks"><li>Guided freshmen through their first year at BINUS</li><li>Led group milestones and community initiative projects</li><li>Freshmen Partner on a tree-planting initiative with my group</li></ul>
+      </div>
+      <div class="collage reveal">
+        <button class="ph p-tall tilt" data-lightbox="assets/img/fl-group.webp" data-caption="Freshmen Leader with group ABN-12"><img src="assets/img/fl-group.webp" alt="Darren with his freshmen group ABN-12" loading="lazy"></button>
+        <button class="ph p-wide tilt" data-lightbox="assets/img/fl-atrium.webp" data-caption="Freshmen Leaders at the BINUS orientation"><img src="assets/img/fl-atrium.webp" alt="Freshmen Leaders and new students at the BINUS orientation" loading="lazy"></button>
+        <button class="ph p-sq tilt" data-lightbox="assets/img/fp-planting.webp" data-caption="Freshmen Partner tree-planting project"><img src="assets/img/fp-planting.webp" alt="Freshmen Partner group planting trees" loading="lazy"></button>
+      </div>
+    </div>
+
+    <div class="lead-row flip">
+      <div class="lead-copy reveal">
+        <span class="tag">SWANARAPALA · 2025 – 2026</span>
+        <h3>Activist &amp; Expo Event Coordinator</h3>
+        <p>SWANARAPALA is the BINUS nature club: mountain trails, climbing walls and heavy packs. As Event Coordinator for its <b>2025 Expo</b>, I raised the onboarding rate by tightening how we spent advertising time and spreading the word to new students at BINUS NEXT.</p>
+        <ul class="ticks"><li>Coordinated the 2025 Expo</li><li>Improved new-member onboarding</li><li>Expeditions and field trips with the club</li></ul>
+      </div>
+      <div class="collage two reveal">
+        <button class="ph p-wide tilt" data-lightbox="assets/img/swa-trail.webp" data-caption="SWANARAPALA on the trail"><img src="assets/img/swa-trail.webp" alt="SWANARAPALA members on a forest trail" loading="lazy"></button>
+        <button class="ph p-wide tilt" data-lightbox="assets/img/swa-basecamp.webp" data-caption="SWANARAPALA before an expedition"><img src="assets/img/swa-basecamp.webp" alt="SWANARAPALA members with their packs before an expedition" loading="lazy"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="sec-head">
+      <p class="kicker reveal">05 / Skills</p>
+      <h2 class="reveal"><span class="scramble" data-text="The toolkit">The toolkit</span></h2>
+    </div>
+    <div class="skills">
+      <div class="sk spot reveal"><h4>ML / AI</h4><p>PyTorch · Hugging Face · Diffusion Models · NLP · OCR · TTS/ASR (F5-TTS, Whisper)</p></div>
+      <div class="sk spot reveal"><h4>Vision &amp; Embedded</h4><p>YOLOv5 · OpenCV · ESP32-CAM · PCB Prototyping</p></div>
+      <div class="sk spot reveal"><h4>Agentic AI</h4><p>LLM APIs · Self-hosted agents · Telegram Bot API</p></div>
+      <div class="sk spot reveal"><h4>Languages</h4><p>Python · C/C++ · Java · SQL</p></div>
+      <div class="sk spot reveal"><h4>Infrastructure</h4><p>Linux · Git · Docker · Tailscale</p></div>
+      <div class="sk spot reveal"><h4>Creative</h4><p>Premiere Pro · DaVinci Resolve · CapCut · Roblox Studio</p></div>
+      <div class="sk spot reveal"><h4>Research</h4><p>Literature review · TTS evaluation (WER, MOS) · Paper writing</p></div>
+      <div class="sk spot reveal"><h4>Spoken</h4><p>English (C2) · Indonesian (native)</p></div>
+    </div>
+
+    <div class="edu">
+      <div class="edu-item reveal"><span class="edu-dot"></span><div><b>BINUS University</b><span>Artificial Intelligence · Aug 2024 – expected 2028</span></div></div>
+      <div class="edu-item reveal"><span class="edu-dot"></span><div><b>SMAK Regina Pacis Bogor</b><span>Science · graduated 2024</span></div></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="contact-card spot reveal">
+      <p class="kicker">06 / Contact</p>
+      <h2><span class="scramble" data-text="Let's build something.">Let's build something.</span></h2>
+      <p>Open to AI and ML internships, research collaborations and creative tech projects.</p>
+      <a class="mail magnetic" href="mailto:darren.m.2507@gmail.com">darren.m.2507@gmail.com</a>
+      <div class="socials">
+        <a class="btn btn-ghost magnetic" href="https://github.com/Hattoe" target="_blank" rel="noopener">GitHub · Hattoe</a>
+        <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/search/results/people/?keywords=Darren%20Makmur" target="_blank" rel="noopener">LinkedIn · Darren Makmur</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><span>© 2026 Darren Makmur</span><span>Jakarta, Indonesia</span></footer>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lb-close" aria-label="Close">×</button>
+  <img alt="">
+  <p class="lb-cap"></p>
+</div>
+
+<script src="main.js?v=2" defer></script>
+</body>
+</html>
